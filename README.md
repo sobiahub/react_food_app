@@ -140,7 +140,7 @@ npm run lint
 ## 🌐 Deployment on Vercel
 The project is deployed on **Vercel** for fast and reliable hosting.
 
-🔗 **Live Demo:** [Tasty Burger by Sobia Mushtaq](https://food-app-mahmud.vercel.app/)
+🔗 **Live Demo:** [Tasty Burger by Sobia Mushtaq](https://react-food-app-jet.vercel.app/)
 
 ---
 
