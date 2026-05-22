@@ -140,7 +140,7 @@ npm run lint
 ## 🌐 Deployment on Vercel
 The project is deployed on **Vercel** for fast and reliable hosting.
 
-🔗 **Live Demo:** [Tasty Burger by Mahmud Alam](https://food-app-mahmud.vercel.app/)
+🔗 **Live Demo:** [Tasty Burger by Sobia Mushtaq](https://food-app-mahmud.vercel.app/)
 
 ---
 
@@ -161,9 +161,9 @@ The project is deployed on **Vercel** for fast and reliable hosting.
 
 ## 📜 Meta Tags (SEO)
 ```html
-<meta name="description" content="Enjoy fresh, delicious, and affordable meals with Tasty Burger by Mahmud Alam. Order online for fast delivery and delicious food!">
-<meta name="keywords" content="Mahmud Alam, Tasty Burger, Pocket Kitchen, food delivery, delicious meals, online food order, fast delivery, affordable food">
-<meta name="author" content="Mahmud Alam">
+<meta name="description" content="Enjoy fresh, delicious, and affordable meals with Tasty Burger by Sobia Mushtaq. Order online for fast delivery and delicious food!">
+<meta name="keywords" content="Sobia Mushtaq, Tasty Burger, Pocket Kitchen, food delivery, delicious meals, online food order, fast delivery, affordable food">
+<meta name="author" content="Sobia Mushtaq">
 <meta name="language" content="English">
 <meta name="robots" content="index, follow">
 ```
@@ -171,9 +171,9 @@ The project is deployed on **Vercel** for fast and reliable hosting.
 ---
 
 ## 🏆 Author
-**Mahmud Alam**  
-- Portfolio Website: [Mahmud Alam](https://mahmudalam.com/)
-- 📧 mahmudalam.official@gmail.com
+**Sobia Mushtaq**  
+- Portfolio Website: [Sobia Mushtaq](https://my-portfolio-wine-two-77.vercel.app/)
+- 📧 sobiamushtaq033@gmail.com
 
 ---
 
